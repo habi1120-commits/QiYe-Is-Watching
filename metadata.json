@@ -1,0 +1,5 @@
+{
+  "name": "OmniTalk - 多重人格 AI 共議室",
+  "description": "一個支援多個 AI 人格同時在線的聊天平台。您可以創建不同的專家角色，讓它們針對您的問題進行多角度的討論與辯論。由 Google Gemini 強力驅動。",
+  "requestFramePermissions": []
+}
